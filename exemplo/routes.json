@@ -1,0 +1,66 @@
+{
+  "fuel_price_brl": 6.0,
+  "km_per_liter": 12,
+  "routes": [
+    {
+      "name": "Litoral Nordestino",
+      "highway": "BR-101",
+      "from": "Recife",
+      "to": "Salvador",
+      "region": "Nordeste",
+      "km": 840,
+      "days": 3,
+      "highlights": 6
+    },
+    {
+      "name": "Planalto Central",
+      "highway": "BR-040",
+      "from": "Brasília",
+      "to": "Rio de Janeiro",
+      "region": "Centro-Oeste",
+      "km": 1170,
+      "days": 3,
+      "highlights": 5
+    },
+    {
+      "name": "Transamazônica",
+      "highway": "BR-230",
+      "from": "Cabedelo",
+      "to": "Lábrea",
+      "region": "Norte",
+      "km": 4260,
+      "days": 14,
+      "highlights": 7
+    },
+    {
+      "name": "Amazônia Ocidental",
+      "highway": "BR-319",
+      "from": "Manaus",
+      "to": "Porto Velho",
+      "region": "Norte",
+      "km": 880,
+      "days": 4,
+      "highlights": 4
+    },
+    {
+      "name": "Costa Catarinense-Gaúcha",
+      "highway": "BR-101",
+      "from": "Florianópolis",
+      "to": "Porto Alegre",
+      "region": "Sul",
+      "km": 460,
+      "days": 2,
+      "highlights": 5
+    },
+    {
+      "name": "Sertão Baiano",
+      "highway": "BR-116",
+      "from": "Fortaleza",
+      "to": "Feira de Santana",
+      "region": "Nordeste",
+      "km": 1020,
+      "days": 3,
+      "highlights": 4
+    }
+  ]
+}
